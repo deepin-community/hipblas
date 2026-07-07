@@ -1,0 +1,12 @@
+0001-remove-immintrin-header.patch
+0002-Fix-missing-lapack-blas.patch
+0003-Disable-omp.patch
+0004-Fix-double-def-in-type_utils.patch
+0005-Fix-double-def-in-utility.patch
+0006-Fix-double-def-near.patch
+0007-Fix-double-def-in-hipblas_arguments.patch
+0008-Use-local-mathjax.patch
+0009-optional-rocsolver.patch
+0010-drop-f16c-instructions.patch
+0011-fix-ambiguous-__half-constructor.patch
+0012-optional-git.patch

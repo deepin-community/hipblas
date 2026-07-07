@@ -1,0 +1,3 @@
+usr/include/hipblas/*.h
+usr/lib/*/cmake/hipblas
+usr/lib/*/libhipblas.so

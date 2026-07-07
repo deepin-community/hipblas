@@ -1,0 +1,11 @@
+Document: libhipblas-doc
+Title: hipBLAS Documentation
+Author: Advanced Micro Devices, Inc.
+Abstract: Documentation describing the design and use of the hipBLAS library.
+Section: Programming
+
+Format: HTML
+Index: /usr/share/doc/libhipblas-dev/html/index.html
+Files: /usr/share/doc/libhipblas-dev/html/*.html
+
+

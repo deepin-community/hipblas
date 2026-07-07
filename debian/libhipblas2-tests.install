@@ -1,0 +1,2 @@
+usr/bin/hipblas-test      usr/libexec/rocm/libhipblas2-tests
+debian/bin/run-tests      usr/libexec/rocm/libhipblas2-tests

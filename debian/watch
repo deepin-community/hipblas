@@ -1,0 +1,6 @@
+Version: 5
+
+Source: https://api.github.com/repos/rocm/hipblas/releases?per_page=100
+Matching-Pattern: https://api.github.com/repos/[^/]+/[^/]+/tarball/rocm-?@ANY_VERSION@
+Filenamemangle: s%rocm-@ANY_VERSION@%hipblas_$1.tar.xz%
+Searchmode: plain
