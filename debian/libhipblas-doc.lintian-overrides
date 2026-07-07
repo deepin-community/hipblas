@@ -1,0 +1,2 @@
+# False positive, this is licence file in generated documentation
+libhipblas-doc: extra-license-file [usr/share/doc/libhipblas-dev/html/_sources/license.rst]

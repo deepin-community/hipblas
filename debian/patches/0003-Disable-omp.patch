@@ -1,0 +1,23 @@
+From: Christian Bayle <bayle@debian.org>
+Date: Fri, 3 Oct 2025 13:16:34 +0200
+Subject: Disable omp
+
+Forwarded: not-needed
+---
+ clients/CMakeLists.txt | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+diff --git a/clients/CMakeLists.txt b/clients/CMakeLists.txt
+index 2a09cca..36dfceb 100644
+--- a/clients/CMakeLists.txt
++++ b/clients/CMakeLists.txt
+@@ -116,7 +116,8 @@ if( BUILD_CLIENTS_BENCHMARKS OR BUILD_CLIENTS_TESTS)
+ 
+   # if it fails to find OpenMP compile and link flags in strange configurations it can just use non-parallel reference computation
+   # if there is no omp.h to find the client compilation will fail and this should be obvious, used to be REQUIRED
+-  find_package(OpenMP)
++# Disable OpenMP
++#  find_package(OpenMP)
+ 
+   if (TARGET OpenMP::OpenMP_CXX)
+     set( COMMON_LINK_LIBS "OpenMP::OpenMP_CXX")

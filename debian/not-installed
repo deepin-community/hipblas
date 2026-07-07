@@ -1,0 +1,4 @@
+usr/share/doc/hipblas/LICENSE.md
+usr/include/hipblas/hipblas_module.f90
+usr/bin/hipblas*
+usr/lib/*/libhipblas_fortran_client.so

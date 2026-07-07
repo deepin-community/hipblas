@@ -1,0 +1,22 @@
+From: Christian Bayle <bayle@debian.org>
+Date: Fri, 3 Oct 2025 22:15:29 +0200
+Subject: Use local mathjax
+
+Forwarded: not-needed
+---
+ docs/doxygen/Doxyfile | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/docs/doxygen/Doxyfile b/docs/doxygen/Doxyfile
+index 7a3e3bf..e3fbcc7 100644
+--- a/docs/doxygen/Doxyfile
++++ b/docs/doxygen/Doxyfile
+@@ -1537,7 +1537,7 @@ MATHJAX_FORMAT         = HTML-CSS
+ # The default value is: http://cdn.mathjax.org/mathjax/latest.
+ # This tag requires that the tag USE_MATHJAX is set to YES.
+ 
+-MATHJAX_RELPATH        = http://cdn.mathjax.org/mathjax/latest
++MATHJAX_RELPATH        = /usr/share/javascript/mathjax
+ 
+ # The MATHJAX_EXTENSIONS tag can be used to specify one or more MathJax
+ # extension names that should be enabled during MathJax rendering. For example
